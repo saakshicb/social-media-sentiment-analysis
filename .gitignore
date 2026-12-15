@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+cloudflared
+.env
+.streamlit/secrets.toml
